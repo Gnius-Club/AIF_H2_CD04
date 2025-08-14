@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciudadanía Digital 4: Balder</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <h1><span class="book-icon">🧑‍💻</span> <strong>Ciudadanía Digital Misión 4:Balder</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">👁️</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Sesión Gnius</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Evaluar cómo las publicaciones pasadas pueden afectar oportunidades futuras y aplicar estrategias para fortalecer su reputación digital.</li>
+                                        <li>Realizar una auditoría personal de la huella digital.</li>
+                                        <li>Diseñar acciones para fortalecer la reputación digital.</li>
+                                        <li>Comprender la relación entre reputación y oportunidades académicas o laborales.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">Recuerdo Relámpago</strong></li>
+                                        <li><strong class="tactic-highlight">Conexión Ada</strong></li>
+                                        <li><strong class="tactic-highlight">Challenge Express</strong></li>
+                                        <li><strong class="tactic-highlight">Ticket de Salida/Tweet de Aprendizaje</strong></li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Análisis de un "artefacto digital" pasado utilizando el marco de auditoría (Contenido, Contexto Ausente, Riesgo).</li>
+                                        <li>Elección y justificación de una acción estratégica para gestionar la huella digital (Archivar, Eliminar, Contextualizar).</li>
+                                        <li>"Tweet de Aprendizaje" individual sobre la gestión estratégica de la reputación digital.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Conexión a internet estable.</li>
+                                        <li>Chat de "Ada" activo y funcionando.</li>
+                                        <li>Presentación de diapositivas.</li>
+                                        <li>Cuadernos u hojas para escribir.</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Revisión de Misión (Interna):</strong>
+                                            <ul>
+                                                <li>Verificar conexión a internet.</li>
+                                                <li>Asegurar disponibilidad y carga de los dispositivos físicos (ej. tabletas, ordenadores).</li>
+                                                <li>Tener la presentación de diapositivas lista y en orden.</li>
+                                                <li>Probar el chat "Ada" para asegurar su operatividad.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Familiarización:</strong> Revisar el flujo de la sesión, los diálogos sugeridos y los tiempos de cada actividad.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: Recuerdo Relámpago ⏰ 5 minutos</h2>
+                <p>Activar el pensamiento analítico al decodificar los componentes de la marca personal de la misión anterior.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Recuerdo Relámpago ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 2. Recuerdo Relámpago: Código en Clave.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Hemos interceptado un mensaje encriptado que resume el núcleo de la misión pasada. Es un anagrama. Su tarea en equipos: descifrarlo. 🕵️‍♂️ El código es: PUOPERTAS DE ROLAV. ¿Qué concepto estratégico se esconde aquí? Tienen un minuto.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Recuerdo Relámpago ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 3. Conexión con la nueva misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Exacto. El código esconde PROPUESTA DE VALOR. La sesión pasada diseñaron esa propuesta. Hoy, vamos a protegerla. Una propuesta de valor sólida puede ser destruida por una huella digital descuidada. Hoy nos movemos de la creación a la gestión de riesgos y la curación estratégica de su historia digital.”</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Conexión Ada ⏰ 20 minutos</h2>
+                <p>Fomentar una interacción autónoma y reflexiva con la plataforma, siguiendo el protocolo de comunicación.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Conexión Ada ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 4. Conexión Ada: Misión Balder.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Conéctense a la plataforma. Inicien la interacción saludando a Ada. Cuando les pregunten qué misión van a desbloquear, la clave es: Misión Balder. ⚖️ Ada los guiará en una inmersión profunda sobre su huella digital, analizando cómo cada rastro construye o deconstruye su marca. Los datos que obtengan serán cruciales”.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Conexión Ada ⏰ 19 minutos</h3>
+                            <p>Revisar diapositiva 5. Temporizador 20 min.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: Challenge Express ⏰ 10 minutos</h2>
+                <p>Presentar un reto de auditoría y gestión de crisis sobre la propia huella digital.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Challenge Express ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 6. Challenge Express: Auditoría Forense Digital - El Caso de 'Mi Yo del Pasado'.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Su 'yo' de hace tres o cuatro años no es quien son hoy, pero sus datos siguen online. Esa versión pasada es un activo o un pasivo para su marca personal actual. Su reto: realizar una auditoría forense a un 'artefacto digital' de su pasado. No vamos a juzgarlo, vamos a analizarlo como un estratega y a decidir un plan de acción para gestionar su impacto."</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Challenge Express ⏰ 4 minutos</h3>
+                            <p>Revisar diapositiva 7. Acción: El Marco de Auditoría.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Busquen a su pareja, estarán compartiendo con ella, pero el trabajo será individual. Piensen en un post, foto o comentario hipotético (o real) de su 'yo del pasado'. Tomen una hoja y analícenlo con este marco de 3 puntos:
+                                <ol>
+                                    <li>Contenido: ¿Qué dice o muestra objetivamente?</li> 
+                                    <li>Contexto Ausente: ¿Qué contexto se pierde? (ej. era una broma interna, una referencia a algo que ya nadie entiende).</li> 
+                                    <li>Riesgo de interpretación: ¿Cómo podría ser malinterpretado por un reclutador universitario o un futuro empleador hoy?</li> 
+                                </ol>
+                                 Sean brutalmente honestos en su análisis. Tienen 4 minutos.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Challenge Express ⏰ 4 minutos</h3>
+                            <p>Revisar diapositiva 8. Acción: Protocolo de Gestión y Feedback.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Basado en su auditoría, elija una acción estratégica del siguiente menú:[Archivar/Privatizar],[Eliminar Definitivamente], o[Contextualizar](dejarlo público pero estar preparado para explicarlo). <br><br> Anoten su elección y una justificación de por qué esa es la jugada correcta para su marca personal a largo plazo. Luego, preséntenle su caso a un compañero para obtener un feedback rápido. ¿Su lógica es sólida?”</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                <h2>⚡ Actividad 4: Ticket de Salida/Tweet de Aprendizaje ⏰ 5 minutos</h2>
+                <p>Sintetizar el aprendizaje en un principio estratégico sobre la gestión de la reputación digital.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 9. Ticket de Salida: Tweet de Aprendizaje.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Para cerrar, hagamos un tweet que capture su nueva mentalidad sobre su huella digital. <br> 📣Ejemplo del maestro: Mi huella digital no es mi biografía, es un conjunto de datos que debo gestionar. Mi trabajo es curar la narrativa, no borrar el pasado. #ReputaciónEstratégica <br> Ahora ustedes.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 10. Puesta en común.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Pueden compartir su tweet con un compañero. Analicen cómo su perspectiva puede complementar o desafiar la del otro. La estrategia se fortalece con múltiples puntos de vista.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Ticket de Salida/Tweet de Aprendizaje ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 11. Cierre de Misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Hoy no se arrepintieron de su pasado, tomaron control de su narrativa futura. Dejaron de ser prisioneros de su huella digital para convertirse en los arquitectos de su reputación. Usen ese poder. Misión completada. ✅"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
